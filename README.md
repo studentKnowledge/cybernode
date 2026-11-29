@@ -1,44 +1,82 @@
-# cybernode
-CyberNode is a simple cybersecurity toolkit built with React.js and Node.js, featuring a password generator, password breach checker (Have I Been Pwned), hash generator, and URL security scanner (VirusTotal).
+🔐 CyberNode
+A Simple Cybersecurity Toolkit
+[!abstract] Project Overview
+CyberNode is a lightweight cybersecurity application built with React.js and Node.js, bringing essential security tools together in one place.
 
-CyberNode 🔐
-CyberNode is a simple cybersecurity application built with React.js and Node.js that provides useful tools to improve online security and protect users.
+Its goal is to make basic cybersecurity services accessible through a simple and user-friendly interface.
 
 🚀 Features
-CyberNode offers four main services:
 
-Password Generator: Generate strong and secure passwords.
-Password Checker: Check whether your passwords have been exposed in known data breaches using Have I Been Pwned.
-Hash Generator: Generate hashes for text using different hashing algorithms.
-URL Checker: Check URLs for potential security threats using the VirusTotal API.
+CyberNode provides four main cybersecurity services:
+
+🔑 Password Generator
+
+Generate strong and secure passwords to improve account protection.
+
+🛡️ Password Checker
+
+Check whether passwords have been exposed in known data breaches using Have I Been Pwned.
+
+#️⃣ Hash Generator
+
+Generate hashes from text using different hashing algorithms.
+
+🌐 URL Checker
+
+Scan URLs for potential security threats using the VirusTotal API.
 
 🛠️ Technologies
-React.js – Frontend
-Node.js – Backend
-Express.js – API and server
-Have I Been Pwned API
-VirusTotal API
-
+Technology	Purpose
+⚛️ React.js	Frontend
+🟢 Node.js	Backend
+🚂 Express.js	Server and API
+🛡️ Have I Been Pwned API	Password breach checking
+🌐 VirusTotal API	URL security scanning
 📦 Installation
-Clone the repository:
-```bash
+[!example] Step 1 — Clone the repository
+bash
 git clone https://github.com/studentKnowledge/cybernode.git
-```
 
-Navigate to the project directory:
-```bash
+[!example] Step 2 — Navigate to the project directory
+bash
 cd cybernode
-```
 
-Install dependencies:
-```bash
+[!example] Step 3 — Install dependencies
+bash
 npm install
-```
 
-Start the application using the appropriate frontend and backend commands.
+[!example] Step 4 — Start the application
+
+Run the frontend and backend using the appropriate development commands.
 
 🔑 API Configuration
-Make sure to configure your API keys and environment variables for the external services, especially VirusTotal.
 
+Configure the required API keys and environment variables before running the application.
+
+In particular, make sure to configure your VirusTotal API key.
+
+[!warning] Security Notice
+Keep your API keys private. Never commit sensitive credentials or .env files containing secrets to GitHub.
+📸 Screenshots
+[!info] Application Preview
+Add screenshots of the CyberNode application here.
+
+Example:
+
+Main dashboard
+Password Generator
+Password Checker
+Hash Generator
+URL Checker
 📌 About
-CyberNode is designed as a simple and accessible cybersecurity toolkit, bringing essential security features together in one application.
+
+CyberNode aims to make basic cybersecurity tools accessible through a simple and user-friendly interface.
+
+Whether you want to generate a secure password, check for data breaches, create hashes, or scan suspicious URLs, CyberNode brings these essential tools together in one application.
+
+[!quote] Project Motto
+🔐 CyberNode — Simple Tools for Better Digital Security.
+🔗 Repository
+GitHub: studentKnowledge/cybernode
+Project: CyberNode
+Category: Cybersecurity / Web Development
