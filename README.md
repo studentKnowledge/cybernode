@@ -21,13 +21,19 @@ VirusTotal API
 
 📦 Installation
 Clone the repository:
+```bash
 git clone https://github.com/studentKnowledge/cybernode.git
+```
 
 Navigate to the project directory:
+```bash
 cd cybernode
+```
 
 Install dependencies:
+```bash
 npm install
+```
 
 Start the application using the appropriate frontend and backend commands.
 
